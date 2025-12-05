@@ -1,11 +1,11 @@
 "use client";
 
-import { AnimatePresence, motion } from "framer-motion";
+import { motion } from "framer-motion";
 import {
-    Bot,
     CheckCircle2,
     Cpu,
     Database,
+    Leaf,
     Mail,
     MessageSquare,
     Shield,
@@ -67,56 +67,8 @@ function ActiveAgentCard() {
             <div className="absolute -inset-1 bg-gradient-to-r from-orange-400/20 to-orange-200/10 dark:from-primary/20 dark:to-secondary/20 rounded-2xl blur-xl opacity-70 pointer-events-none"></div>
 
             {/* Card Header */}
-            <div className="relative flex items-center justify-between mb-6 border-b border-border pb-4">
-                <div className="flex items-center gap-3">
-                    <div className="relative">
-                        <div className="absolute inset-0 bg-orange-400 dark:bg-primary blur-md opacity-40 animate-pulse rounded-xl"></div>
-                        <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-orange-100 to-orange-300 dark:from-muted dark:to-background border border-border flex items-center justify-center">
-                            <Bot size={20} className="text-orange-500 dark:text-primary" />
-                        </div>
-                    </div>
-                    <div>
-                        <div className="text-sm font-bold text-neutral-900 dark:text-foreground">Finance_Agent_01</div>
-                        <div className="text-[10px] text-green-600 dark:text-success font-mono flex items-center gap-1">
-                            <span className="w-1.5 h-1.5 rounded-full bg-green-500 dark:bg-success animate-pulse"></span>
-                            ONLINE
-                        </div>
-                    </div>
-                </div>
-                <div className="text-[10px] font-mono text-neutral-400 dark:text-muted-foreground">v2.4.0</div>
-            </div>
-
-            {/* Active Step Animation */}
-            <div className="relative h-24">
-                <AnimatePresence mode="wait">
-                    <motion.div
-                        key={step}
-                        initial={{ opacity: 0, x: 20 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        exit={{ opacity: 0, x: -20 }}
-                        transition={{ duration: 0.3 }}
-                        className="absolute inset-0"
-                    >
-                        <div className={`flex items-center gap-2 text-sm font-bold ${steps[step].colorClass} mb-2`}>
-                            {React.createElement(steps[step].icon, { size: 16 })}
-                            {steps[step].title}
-                        </div>
-                        <div className="font-mono text-xs text-neutral-600 dark:text-muted-foreground bg-orange-50/70 dark:bg-background/30 p-3 rounded-lg border border-border">
-                            &gt; {steps[step].detail}
-                            <span className="animate-pulse inline-block ml-1 w-1.5 h-3 bg-orange-400 dark:bg-primary align-middle"></span>
-                        </div>
-                    </motion.div>
-                </AnimatePresence>
-            </div>
-
-            {/* Progress Bar */}
-            <div className="mt-4 h-1 w-full bg-orange-100 dark:bg-muted rounded-full overflow-hidden">
-                <motion.div
-                    className="h-full bg-gradient-to-r from-orange-400 to-orange-600 dark:from-primary dark:to-secondary"
-                    initial={{ width: "0%" }}
-                    animate={{ width: "100%" }}
-                    transition={{ duration: 3.5, ease: "linear", repeat: Infinity }}
-                />
+            <div>
+                Add Content Related to Kilima - By dev
             </div>
         </motion.div>
     );
@@ -164,10 +116,10 @@ function AuthSideHeader() {
     return (
         <div className="relative z-10">
             <div className="flex items-center gap-3 text-xl font-bold tracking-tight">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-orange-500 dark:bg-primary shadow-lg shadow-orange-400/30 dark:shadow-primary/20">
-                    <Zap size={20} fill="currentColor" className="text-white" />
+                <div className="w-8 h-8 bg-orange-500 rounded-lg flex items-center justify-center">
+                    <Leaf className="w-5 h-5 text-white" />
                 </div>
-                <span className="text-neutral-900 dark:text-white">FlowForge</span>
+                <span className="text-neutral-900 dark:text-white">Kilima</span>
             </div>
         </div>
     );

@@ -56,7 +56,7 @@ export const SignInView = ({ className, ...props }: React.ComponentProps<"div">)
                 {
                     onSuccess: () => {
                         toast.success("Sign in successfully")
-                        router.push("/")
+                        router.push("/dashboard")
                     },
                     onError: (ctx) => {
                         handledError = true;
@@ -116,7 +116,7 @@ export const SignInView = ({ className, ...props }: React.ComponentProps<"div">)
                 {
                     onSuccess: () => {
                         toast.success("Sign in successfully")
-                        router.push("/")
+                        router.push("/dashboard")
                     },
                     onError: (ctx) => {
                         handledError = true;
@@ -151,7 +151,7 @@ export const SignInView = ({ className, ...props }: React.ComponentProps<"div">)
                         <div className="flex flex-col items-center text-center">
                             <h1 className="text-2xl font-bold">Welcome back</h1>
                             <p className="text-muted-foreground text-balance">
-                                Login to your Nodebase account
+                                Login to your Kilima AI
                             </p>
                         </div>
                         <div className="grid gap-3">

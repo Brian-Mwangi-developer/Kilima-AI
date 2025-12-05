@@ -63,7 +63,7 @@ export const SignUpView = ({ className, ...props }: React.ComponentProps<"div">)
             {
                 onSuccess: () => {
                     toast.success("Account created successfully");
-                    router.push("/");
+                    router.push("/dashboard");
                 },
                 onError: (ctx) => {
                     toast.error(ctx.error.message);
@@ -82,7 +82,7 @@ export const SignUpView = ({ className, ...props }: React.ComponentProps<"div">)
                 {
                     onSuccess: () => {
                         toast.success("Sign up successfully")
-                        router.push("/")
+                        router.push("/dashboard")
                     },
                     onError: (ctx) => {
                         handledError = true;
@@ -111,7 +111,7 @@ export const SignUpView = ({ className, ...props }: React.ComponentProps<"div">)
                 {
                     onSuccess: () => {
                         toast.success("Sign up successfully")
-                        router.push("/")
+                        router.push("/dashboard")
                     },
                     onError: (ctx) => {
                         handledError = true;
@@ -141,7 +141,7 @@ export const SignUpView = ({ className, ...props }: React.ComponentProps<"div">)
                     <div className="flex flex-col gap-6">
                         <div className="flex flex-col items-center text-center">
                             <h1 className="text-2xl font-bold">
-                                Welcome to <span className=" text-primary">Nodebase</span>
+                                Welcome to <span className=" text-primary">Kilima AI</span>
                             </h1>
                             <p className="text-muted-foreground text-balance">
                                 Create an account
@@ -245,7 +245,8 @@ export const SignUpView = ({ className, ...props }: React.ComponentProps<"div">)
                             </span>
                         </div>
                         <div className="grid grid-cols-2 gap-4">
-                            <Button onClick={onContinueWithGithub} variant="outline" type="button" className="w-full">
+
+                            <Button disabled={true} onClick={onContinueWithGithub} variant="outline" type="button" className="w-full">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                                     {" "}
                                     <path
